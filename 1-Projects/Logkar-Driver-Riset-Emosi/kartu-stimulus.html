@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Kartu Stimulus — Logkar Driver</title>
+<style>
+@page { size: A4 portrait; margin: 8mm; }
+* { box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; color: #111; }
+.page { display: flex; gap: 6mm; justify-content: center; align-items: flex-start; page-break-after: always; }
+.page:last-child { page-break-after: auto; }
+.card { width: 92mm; height: 165mm; border: 2px solid #333; border-radius: 12mm; padding: 6mm; display: flex; flex-direction: column; background: #fff; }
+.card-head { font-size: 10px; color: #555; display: flex; gap: 6px; margin-bottom: 2mm; flex-wrap: wrap; align-items: center; }
+.card-head .kode { font-weight: bold; background: #1e3a5f; color: #fff; padding: 1px 6px; border-radius: 8px; }
+.card-head .kat { color: #8a6d00; font-weight: bold; }
+.card-head .prio { font-weight: bold; }
+.p-tinggi { color: #c0392b; } .p-sedang { color: #b7791f; } .p-rendah { color: #2e7d32; }
+.konteks { font-size: 9px; color: #888; margin-bottom: 4mm; font-style: italic; }
+.screen { flex: 1; border: 1px solid #ddd; border-radius: 6mm; background: #fafafa; padding: 6mm; display: flex; flex-direction: column; justify-content: center; gap: 5mm; }
+.t-title { font-size: 17px; font-weight: bold; text-align: center; }
+.t-body { font-size: 14px; text-align: center; color: #333; }
+.t-btn { background: #1e3a5f; color: #fff; font-size: 15px; font-weight: bold; text-align: center; padding: 4mm; border-radius: 4mm; width: 80%; align-self: center; }
+.t-btn2 { background: #fff; color: #1e3a5f; border: 1.5px solid #1e3a5f; }
+.t-list { font-size: 13px; color: #333; display: flex; flex-direction: column; gap: 3mm; }
+.t-list .li { border-bottom: 1px dashed #ccc; padding-bottom: 2mm; }
+.t-banner { background: #fff3cd; border: 1px solid #d9a400; color: #5a4400; font-size: 13px; text-align: center; padding: 4mm; border-radius: 3mm; }
+.t-snack { background: #333; color: #fff; font-size: 13px; text-align: center; padding: 4mm; border-radius: 3mm; }
+.t-term { font-size: 30px; font-weight: bold; text-align: center; color: #1e3a5f; }
+.t-cta { font-size: 15px; font-weight: bold; text-align: center; color: #b06200; }
+.intro { display: block; }
+.intro h1 { font-size: 20px; }
+.intro p { font-size: 13px; }
+.intro .small { color: #666; font-size: 11px; }
+</style></head><body>
+<div class="page intro">
+<h1>Kartu Stimulus — Riset Copy/Istilah Logkar Driver</h1>
+<p>Cetak di kertas HVS (A4 portrait). Potong jadi 2 kartu per halaman. Tunjukkan <b>satu kartu</b> ke supir, biarkan dia baca <b>±3 detik</b>, lalu gali reaksinya.</p>
+<p class="small">Kode K1–K15 · Prioritas: 🔴 Tinggi (ulik lebih dalam) · 🟡 Sedang · 🟢 Rendah (cukup 1 pertanyaan). Jangan tunjukkan dua kartu bersamaan.</p>
+</div>
+<div class="page"><div class="card">
+  <div class="card-head"><span class="kode">K1</span> <span class="flow">F1 · Unggah Foto Surat Jalan</span> <span class="kat">Kalimat &amp; Kata</span> <span class="prio p-sedang">🟡 Sedang</span></div>
+  <div class="konteks">Title, body, button unggah foto di Ringkasan Pengiriman</div>
+  <div class="screen"><div class="t-title">Foto Bukti Pengiriman (Wajib)</div><div class="t-body">Unggah foto surat jalan.</div><div class="t-btn">Unggah</div></div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="kode">K2</span> <span class="flow">F1 · Unggah Foto Surat Jalan</span> <span class="kat">Kalimat</span> <span class="prio p-tinggi">🔴 Tinggi</span></div>
+  <div class="konteks">Panduan unggah foto (contoh benar &amp; salah)</div>
+  <div class="screen"><div class="t-title">Panduan Foto Surat Jalan</div><div class="t-list"><div class='li'>• Tulisan terbaca jelas</div><div class='li'>• Terklip dan buram</div><div class='li'>• Terpotong dan gelap</div><div class='li'>• Pastikan unggah foto surat jalan sesuai panduan.</div></div></div>
+</div></div><div class="page"><div class="card">
+  <div class="card-head"><span class="kode">K3</span> <span class="flow">F1 · Unggah Foto Surat Jalan</span> <span class="kat">Kalimat</span> <span class="prio p-tinggi">🔴 Tinggi</span></div>
+  <div class="konteks">Handler gagal unggah foto (+ tombol unggah ulang)</div>
+  <div class="screen"><div class="t-title">Gagal unggah foto</div><div class="t-body">Foto terdeteksi tidak sesuai dengan ketentuan, silakan unggah foto ulang.</div><div class="t-btn">Unggah Foto Ulang</div></div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="kode">K4</span> <span class="flow">F2 · Mode Offline</span> <span class="kat">Kalimat</span> <span class="prio p-tinggi">🔴 Tinggi</span></div>
+  <div class="konteks">Info offline aktif tapi DO tetap bisa dijalankan</div>
+  <div class="screen"><div class="t-banner">Sedang offline, DO tetap bisa dijalankan</div></div>
+</div></div><div class="page"><div class="card">
+  <div class="card-head"><span class="kode">K5</span> <span class="flow">F2 · Mode Offline</span> <span class="kat">Istilah</span> <span class="prio p-tinggi">🔴 Tinggi</span></div>
+  <div class="konteks">Empty state halaman tidak tersedia saat offline</div>
+  <div class="screen"><div class="t-title">Tidak tersedia di mode offline</div></div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="kode">K6</span> <span class="flow">F2 · Mode Offline</span> <span class="kat">Kalimat</span> <span class="prio p-tinggi">🔴 Tinggi</span></div>
+  <div class="konteks">Bottom sheet gagal sinkronisasi data DO</div>
+  <div class="screen"><div class="t-title">Gagal memperbarui data</div><div class="t-body">Mohon maaf, terjadi kesalahan pada sistem kami. Silakan coba beberapa saat lagi.</div><div class="t-btn">Coba Lagi</div><div class="t-btn t-btn2">Nanti Saja</div></div>
+</div></div><div class="page"><div class="card">
+  <div class="card-head"><span class="kode">K7</span> <span class="flow">F3 · Ambil Poin Harian</span> <span class="kat">Kata</span> <span class="prio p-tinggi">🔴 Tinggi</span></div>
+  <div class="konteks">CTA floating button ke Poin Harian</div>
+  <div class="screen"><div class="t-cta">AMBIL POIN DI SINI →</div></div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="kode">K8</span> <span class="flow">F3 · Ambil Poin Harian</span> <span class="kat">Kata</span> <span class="prio p-sedang">🟡 Sedang</span></div>
+  <div class="konteks">Tombol klaim poin harian</div>
+  <div class="screen"><div class="t-btn">Ambil 5 Poin Hari Ini</div></div>
+</div></div><div class="page"><div class="card">
+  <div class="card-head"><span class="kode">K9</span> <span class="flow">F4 · Tukar &amp; Pakai Hadiah</span> <span class="kat">Istilah</span> <span class="prio p-tinggi">🔴 Tinggi</span></div>
+  <div class="konteks">Tab menu Pakai Hadiah</div>
+  <div class="screen"><div class="t-term">Pakai Hadiah</div></div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="kode">K10</span> <span class="flow">F4 · Tukar &amp; Pakai Hadiah</span> <span class="kat">Kata</span> <span class="prio p-rendah">🟢 Rendah</span></div>
+  <div class="konteks">Tombol mulai pakai/kirim hadiah</div>
+  <div class="screen"><div class="t-btn">Pakai</div></div>
+</div></div><div class="page"><div class="card">
+  <div class="card-head"><span class="kode">K11</span> <span class="flow">F4 · Tukar &amp; Pakai Hadiah</span> <span class="kat">Istilah</span> <span class="prio p-tinggi">🔴 Tinggi</span></div>
+  <div class="konteks">Tab menu Tukar Poin</div>
+  <div class="screen"><div class="t-term">Tukar Poin</div></div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="kode">K12</span> <span class="flow">F4 · Tukar &amp; Pakai Hadiah</span> <span class="kat">Istilah</span> <span class="prio p-tinggi">🔴 Tinggi</span></div>
+  <div class="konteks">Title Pilihan Kado</div>
+  <div class="screen"><div class="t-term">Pilihan Kado</div></div>
+</div></div><div class="page"><div class="card">
+  <div class="card-head"><span class="kode">K13</span> <span class="flow">F4 · Tukar &amp; Pakai Hadiah</span> <span class="kat">Istilah</span> <span class="prio p-sedang">🟡 Sedang</span></div>
+  <div class="konteks">Jumlah poin yang masih kurang</div>
+  <div class="screen"><div class="t-term">-45,253</div></div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="kode">K14</span> <span class="flow">F4 · Tukar &amp; Pakai Hadiah</span> <span class="kat">Kata</span> <span class="prio p-tinggi">🔴 Tinggi</span></div>
+  <div class="konteks">Tombol tukarkan poin dengan hadiah</div>
+  <div class="screen"><div class="t-btn">Tukarkan</div></div>
+</div></div><div class="page"><div class="card">
+  <div class="card-head"><span class="kode">K15</span> <span class="flow">F4 · Tukar &amp; Pakai Hadiah</span> <span class="kat">Kata</span> <span class="prio p-rendah">🟢 Rendah</span></div>
+  <div class="konteks">Tombol langsung pakai hadiah</div>
+  <div class="screen"><div class="t-btn">Langsung Pakai Hadiah</div></div>
+</div></div>
+</body></html>

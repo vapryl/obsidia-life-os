@@ -1,0 +1,76 @@
+fase,kode,prioritas,tipe,no_tanya,pertanyaan,jenis_data,tarikan_output,SUPIR-01,SUPIR-02,SUPIR-03,SUPIR-04,SUPIR-05,catatan
+0,-,-,jawaban,1,Nama Supir,identitas,Segmen persona
+0,-,-,jawaban,2,Jenis Truk,identitas,Segmen persona
+0,-,-,jawaban,3,Nomor Polisi,identitas,Segmen persona
+0,-,-,jawaban,4,Pengalaman Jadi Supir,identitas,Segmen persona
+0,-,-,jawaban,5,Rute (Long/Short-haul),identitas,Segmen persona
+1,-,-,jawaban,1,Pekerjaan Paling Bikin Capek/Mikir,mental_state,Mental State Dominan
+1,-,-,jawaban,2,Hal Paling Dikhawatirkan di Jalan,mental_state,Mental State Dominan
+1,-,-,jawaban,3,Kendala Paling Sering di Logkar,emotional_trigger,Emotional Trigger
+1,-,-,jawaban,4,Pengalaman Dikejar Waktu,emotional_trigger,Emotional Trigger
+1,-,-,jawaban,5,Pengalaman Sinyal Hilang,mental_state / emotional_trigger,Mental State / Trigger
+2,K1,🟡,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K1,🟡,jawaban,1,Tahu Langkah Setelah Bongkar,pemahaman,Validasi kejelasan
+2,K1,🟡,jawaban,2,Tombol yang Biasa Ditekan,aksi,Validasi kejelasan
+2,K2,🔴,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K2,🔴,jawaban,1,Paham Info Panduan Foto,pemahaman,Validasi kejelasan
+2,K2,🔴,jawaban,2,Info yang Bikin Bingung,pemahaman,Validasi kejelasan
+2,K2,🔴,jawaban,3,Langkah Unggah & Beda 2 Tombol,pemahaman,Validasi kejelasan
+2,K2,🔴,jawaban,4,Kebutuhan Saat Tidak Paham,kebutuhan_kejelasan,Validasi kejelasan
+2,K3,🔴,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K3,🔴,jawaban,1,Arti Kata 'Ketentuan',pemahaman_istilah,Validasi kejelasan
+2,K3,🔴,jawaban,2,Aksi Saat Gagal Unggah,aksi,Validasi kejelasan
+2,K3,🔴,jawaban,3,Arti Tombol 'Unggah Foto Ulang',pemahaman,Validasi kejelasan
+2,K3,🔴,jawaban,4,Pikiran Buruk Saat Gagal,pikiran_buruk,Reassurance content
+2,K3,🔴,jawaban,5,Kalimat ke Teman (Tes Teman),tes_teman,Tone & Voice + empathy copy
+2,K4,🔴,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K4,🔴,jawaban,1,Info yang Ingin Disampaikan,pemahaman,Validasi kejelasan
+2,K4,🔴,jawaban,2,Perasaan Setelah Baca Info,emosi_verbal,Bukti + Prioritas
+2,K4,🔴,jawaban,3,Cemas Laporan Hilang,pikiran_buruk,Reassurance content
+2,K4,🔴,jawaban,4,Kalimat ke Teman (Tes Teman),tes_teman,Tone & Voice + empathy copy
+2,K5,🔴,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K5,🔴,jawaban,1,Istilah Sama dengan Info Sebelumnya?,pemahaman,Validasi kejelasan
+2,K5,🔴,jawaban,2,Arti 'Mode Offline' Versi Supir,kata_pengganti,Glossary / copy rule
+2,K5,🔴,jawaban,3,Istilah 'Mode Offline' ke Teman,kata_pengganti,Glossary / copy rule
+2,K6,🔴,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K6,🔴,jawaban,1,Penyebab Data Gagal,pemahaman,Validasi kejelasan
+2,K6,🔴,jawaban,2,Pilihan 'Coba Lagi' vs 'Nanti Saja',aksi_pilihan,Validasi kejelasan
+2,K6,🔴,jawaban,3,Pikiran Buruk (Takut Dituduh),pikiran_buruk,Reassurance content
+2,K6,🔴,jawaban,4,Kalimat ke Teman (Tes Teman),tes_teman,Tone & Voice + empathy copy
+2,K7,🔴,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K7,🔴,jawaban,1,Arti & Tujuan Tombol Poin,pemahaman,Validasi kejelasan
+2,K7,🔴,jawaban,2,Minat & Ragu Menekan,motivasi,Validasi kejelasan
+2,K7,🔴,jawaban,3,Ekspektasi Setelah Ditekan,ekspektasi,Gap ekspektasi
+2,K7,🔴,jawaban,4,Kepercayaan (Beneran/Tipu-tipu),trust,Sinyal kepercayaan
+2,K8,🟡,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K8,🟡,jawaban,1,Langkah Selanjutnya,pemahaman,Validasi kejelasan
+2,K8,🟡,jawaban,2,Minat Menekan Tombol,motivasi,Validasi kejelasan
+2,K8,🟡,jawaban,3,Perlu Ditekan atau Tidak,motivasi,Validasi kejelasan
+2,K9,🔴,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K9,🔴,jawaban,1,Isi Tab Menu 'Pakai Hadiah',pemahaman,Validasi kejelasan
+2,K9,🔴,jawaban,2,Hadiah Langsung Dipakai?,ekspektasi,Gap ekspektasi
+2,K9,🔴,jawaban,3,Cara Mulai Pakai Hadiah,pemahaman,Validasi kejelasan
+2,K10,🟡,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K10,🟡,jawaban,1,Ekspektasi Setelah Tekan 'Pakai',ekspektasi,Gap ekspektasi
+2,K10,🟡,jawaban,2,Langsung Kepakai atau Ada Proses,ekspektasi,Gap ekspektasi
+2,K11,🔴,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K11,🔴,jawaban,1,Tujuan Menekan Tab 'Tukar Poin',ekspektasi,Gap ekspektasi
+2,K11,🔴,jawaban,2,Langsung Tukar atau Ada Proses,ekspektasi,Gap ekspektasi
+2,K11,🔴,jawaban,3,Isi Tab Menu 'Tukar Poin',pemahaman,Validasi kejelasan
+2,K11,🔴,jawaban,4,Bisa Ngapain di Sini,ekspektasi,Gap ekspektasi
+2,K12,🔴,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K12,🔴,jawaban,1,'Kado' vs 'Hadiah',kata_pengganti,Glossary / copy rule
+2,K12,🔴,jawaban,2,Pikiran/Rasa Baca 2 Kata,kata_pengganti_rasa,Glossary / copy rule
+2,K12,🔴,jawaban,3,Kata Pengganti ('Paket Hadiah'),kata_pengganti,Glossary / copy rule
+2,K13,🟡,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K13,🟡,jawaban,1,Arti Angka Minus,pemahaman,Validasi kejelasan
+2,K13,🟡,jawaban,2,Bisa Ditukar atau Belum,pemahaman,Validasi kejelasan
+2,K13,🟡,jawaban,3,Info yang Dibutuhkan,kata_pengganti_info,Glossary / copy rule
+2,K14,🔴,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K14,🔴,jawaban,1,Arti Tombol 'Tukarkan',pemahaman,Validasi kejelasan
+2,K14,🔴,jawaban,2,Langsung Dipakai atau Nukar Dulu,ekspektasi,Gap ekspektasi
+2,K14,🔴,jawaban,3,Ekspektasi Setelah Ditekan,ekspektasi,Gap ekspektasi
+2,K15,🟢,tick,-,Tick Emosi,emosi,Bukti + Prioritas
+2,K15,🟢,jawaban,1,Arti Tombol 'Langsung Pakai Hadiah',pemahaman,Validasi kejelasan
+2,K15,🟢,jawaban,2,Beda dengan 'Nanti Saja',pemahaman,Validasi kejelasan
+3,-,-,jawaban,1,Tulisan Lain yang Bikin Bingung (Blind Spot),blind_spot,Backlog revisi

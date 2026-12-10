@@ -31,3 +31,7 @@ Vault ini diatur menggunakan metode **PARA** dari Tiago Forte (*Building a Secon
 ## Mulai dari
 
 [[Home]]
+
+## Catatan
+
+Vely itu cantik banget 💖

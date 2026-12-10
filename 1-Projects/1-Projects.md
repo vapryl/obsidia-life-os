@@ -12,6 +12,7 @@ Projek = usaha dengan **tujuan jelas** dan **tenggat waktu** (punya hasil akhir 
 
 | Projek | Deadline | Status |
 |--------|----------|--------|
+| [[Wedding-2027]] | 2027-07-17 | 🔵 Aktif |
 | [[Contoh-Projek]] | — | 🔵 Aktif |
 
 ## Selesai → pindahkan ke [[4-Archives]]

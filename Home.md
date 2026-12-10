@@ -26,9 +26,7 @@ Dashboard utama vault. Mulai dari sini setiap hari.
 
 ## 🚀 Projek aktif
 
-*(link ke catatan projek yang sedang berjalan)*
-
-- 
+- 💍 [[Wedding-2027]] — target 17 Juli 2027
 
 ## ⏳ Menunggu / Follow-up
 
