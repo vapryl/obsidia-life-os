@@ -89,10 +89,12 @@ Alternatif **Sabtu, 30 Januari 2027** (22 Syaban 1448 H) kalau mau jeda lebih pa
 > ⚠️ Ini **jalur paralel**, bukan fase setelah Fase 1. Persiapan lamaran (Des) jalan bersamaan dengan booking venue — makanya tanggalnya dikunci lebih awal, **6 Des 2026**.
 
 - [ ] **Kunci tanggal lamaran** — keputusan berdua dulu, kabari keluarga 📅 2026-12-06 🔺
-- [ ] Pilih **resto di Serang** (ruang privat) & tetapkan daftar tamu 20–25 orang 📅 2026-12-13
+- [ ] Pilih **resto di Serang** (ruang privat) & tetapkan daftar tamu **10–15 orang** 📅 2026-12-13
 - [ ] Pesan **konsumsi** / katering rumahan 📅 2027-01-06
-- [ ] Dekor mini / bunga meja (jangan lebih dari ini) 📅 2027-01-08
-- [ ] Siapkan **seserahan / cincin lamaran** — kalau memang ada 📅 2027-01-09
+- [ ] ~~Dekor mini / bunga meja~~ — **dibatalkan**, lamaran tanpa dekorasi (12 Des 2026) 📅 2026-12-13
+- [ ] **Ukur ukuran jari Vely** untuk cincin engagement 📅 2026-12-15
+- [ ] **Beli cincin engagement** (Rp 3 jt, sudah masuk [[Budget]]) — jangan tunggu Feb/Apr 🔺 📅 2026-12-22
+- [ ] Siapkan **seserahan** untuk lamaran — kalau memang ada 📅 2027-01-09
 - [ ] **Kabari keluarga inti**: tanggal 17 Juli 2027 + minta restu 📅 2027-01-09 🔺
 - [ ] Sebar undangan **WA / lisan** ke keluarga inti 📅 2027-01-09
 - [ ] Dokumentasi sederhana — HP teman, atau tanya vendor foto biaya **tambah 1 jam** 📅 2027-01-10
@@ -116,8 +118,11 @@ Alternatif **Sabtu, 30 Januari 2027** (22 Syaban 1448 H) kalau mau jeda lebih pa
 >
 > Tanpa tiga ini, lamaran cuma makan-makan. Catat hasilnya di [[Log-Keputusan]] di hari yang sama.
 
-> [!warning] Kalau format lamaran sampai **tukar cincin**
-> Cincin lamaran bukan cincin kawin. Tentukan sekarang: beli cincin lamaran terpisah (Rp 1,5–3 jt), atau pakai cincin kawin yang dibeli lebih awal (jadwal beli cincin saat ini **15 Apr 2027** — harus dimajukan ke Des 2026).
+> [!check] Sudah diputuskan 12 Des 2026 — **cincin engagement**
+> **Beli cincin engagement terpisah, Rp 3 jt, masuk plafon Rp 120 jt** (lihat [[Budget]]).
+> Cincin kawin sepasang tetap Rp 5 jt dengan jadwal lama (**15 Apr 2027**) — jangan dipakai untuk lamaran.
+>
+> ⚠️ **Konsekuensi jadwal:** kalau cincin engagement mau dipakai/diberikan saat **lamaran 16 Jan 2027**, pembeliannya **tidak boleh menunggu Feb–Apr**. Targetkan beli **akhir Des 2026 – awal Jan 2027**, sebelum tanggal lamaran. Ukuran jari harus diukur dulu (jangan menebak), dan resizing butuh 3–7 hari.
 
 ---
 

@@ -37,12 +37,12 @@ Isi ini dulu — semua file lain bergantung ke sini.
 |---|---|---|---|
 | 1 | Tanggal (akad / resepsi) | **Sabtu, 17 Juli 2027** — revisi 28 Okt 2026 (April: adik Reza · Mei: sepupu Vely). Dasar & verifikasi di [[Tanggal-Pernikahan]] | ✅ fix |
 | 2 | Kota / lokasi | **Kandidat: Serang / Jakarta / Bekasi** — belum diputuskan | 🤔 |
-| 3 | Budget total | **Rp 120.000.000** (plafon disetujui 29 Okt 2026). Terkumpul **Rp 97 jt**, kurang Rp 23 jt → lunas sebelum 3 Jul 2027 — termasuk mahar, prenup, MCU, cincin, seserahan, prewedding, akad+resepsi 1 hari. Honeymoon dari angpao | ✅ fix |
+| 3 | Budget total | **Rp 120.000.000** (plafon disetujui 29 Okt 2026). Terkumpul **Rp 97 jt**, kurang Rp 23 jt → lunas sebelum 3 Jul 2027 — termasuk mahar, prenup, MCU, **cincin kawin sepasang + cincin engagement**, **photobooth**, seserahan, prewedding, akad+resepsi 1 hari. Honeymoon dari angpao | ✅ fix |
 | 4 | Estimasi jumlah tamu | **300 kepala — di luar crew** (total ±335 orang di lokasi) → **300 porsi prasmanan + 35 nasi box crew** (lihat [[Tamu]]) | ✅ fix |
 | 5 | Konsep / adat | **Akad adat Sunda · resepsi internasional**, indoor. Orang tua **tidak di pelaminan** (duduk di meja dekat pengantin). Waktu: belum diputuskan | 🤔 |
 | 6 | Venue | — | ⬜ belum |
 | 7 | WO / planner (atau panitia keluarga) | **WO + WP** (WP opsional) — vendor belum dipilih | 🤔 |
-| 8 | Lamaran / pertemuan keluarga | **Januari 2027** (usulan Sabtu, 16 Jan) — **20–25 orang, resto di Serang**, Rp 3–6 jt. Vendor: survey + soft hold Des, DP setelah lamaran | 🤔 tanggal usulan |
+| 8 | Lamaran / pertemuan keluarga | **Januari 2027** (usulan Sabtu, 16 Jan) — **10–15 orang, resto di Serang, tanpa dekorasi** *(revisi 12 Des 2026, sebelumnya 20–25 orang + dekor)*. Pos budget turun ke **Rp 1,5–3 jt** (konsumsi + makeup). Vendor: survey + soft hold Des, DP setelah lamaran | 🤔 tanggal usulan |
 
 > Setiap keputusan yang **sudah fix**, catat di [[Log-Keputusan]] — biar tidak dibahas ulang 5 kali.
 
@@ -62,6 +62,7 @@ Isi ini dulu — semua file lain bergantung ke sini.
 | [[Katering]] | Hitungan porsi: 300 kepala, no-show, biaya per pax |
 | [[Honeymoon]] | Dipisah dari budget, statusnya nanti |
 | [[Vendors]] | Database vendor + status DP + pelunasan |
+| [[00 - Index Riset Vendor\|Riset Vendor]] 📚 | Rangkuman 7 brosur harga vendor (Zhalova, Aurora, OMIRA, Haddin, Platinum) + perbandingan |
 | [[Tamu]] | Daftar tamu + RSVP + rekap per kelompok |
 | [[Konsep]] | Tema, palet warna, adat, prioritas |
 | [[Rundown-Hari-H]] | Susunan acara & pembagian tugas hari H |

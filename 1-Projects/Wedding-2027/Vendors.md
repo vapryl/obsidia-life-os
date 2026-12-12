@@ -48,6 +48,27 @@ Ceklis kalau sudah ada kandidat/booking. Kategori bertanda ⭐ = **vendor kunci*
 | Kue | | | | | | 🔍 |
 | Cincin | | | | | | 🔍 |
 
+## 📚 Riset Brosur Harga (Des 2026)
+
+Tujuh brosur vendor sudah dirangkum detail — harga, isi paket, add-on, syarat DP, dan analisis relevansi ke budget kita. Mulai dari sini:
+
+| Vendor | Produk | Harga |
+|---|---|---|
+| [[00 - Index Riset Vendor\|📚 Index + perbandingan semua vendor]] | — | — |
+| [[Zhalova - All In Gedung 2027]] | Dekor + MUA + WO + doc + entertainment | Rp 40,5 – 85,9 jt |
+| [[Zhalova - One Stop Wedding 2027]] | Semua termasuk katering | Rp 106 – 148 jt |
+| [[Aurora Spekta - Guide Price 2026]] | WO Rp 3,5–7,5 jt · All-in Rp 90–125 jt | |
+| [[Omira Planner - Price Guide 2026]] | Planner Rp 5 jt · WO Rp 1,5–10 jt · All-in Rp 35,5–168 jt | |
+| [[Haddin Decoration - Pricelist Gedung]] | Dekorasi gedung saja | Rp 22 – 37 jt |
+| [[Haddin Decoration - All In Package Gedung]] | 🔥 Dekor + MUA + doc + WO + MC + entertainment | **Rp 56,9 – 69,9 jt** |
+| [[Platinum Wedding - Price List 2026]] | One-stop 1.000 pax + WO Rp 6–13 jt | |
+
+> [!important] Temuan utama dari riset
+> - Paket one-stop di folder itu semua untuk **600–1.000 pax** — kita cuma 300. Harga wajib dinegosiasi ke skala kita.
+> - Alokasi dekorasi **Rp 7,56 jt** di [[Budget]] jauh di bawah pasar (**Rp 22 jt** termurah untuk dekorasi gedung penuh).
+> - Jasa **WO hari H** Rp 4,5–6 jt sudah tersedia dan **masuk** alokasi Rp 8 jt — bahkan ada yang sudah termasuk MC.
+> - Vendor MUA/fotografer yang sama muncul di 3 brosur berbeda → harga paket sebagian adalah markup koordinasi. Bisa didekati langsung.
+
 ## ❓ Pertanyaan Wajib ke Setiap Vendor
 
 Tanyakan ini **sebelum** transfer apa pun:

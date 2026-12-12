@@ -43,7 +43,7 @@ Ngobrolin dengan keluarga **lebih awal** — ini yang paling sering bikin konfli
 
 | Tradisi | Pihak | Wajib / Opsional | Siapa yang mengurus |
 |---|---|---|---|
-| **Lamaran / pertemuan keluarga** (Jan 2027, usulan 16 Jan) | Dua pihak | ✅ disepakati — 20–25 orang, resto di Serang | Berdua + keluarga inti |
+| **Lamaran / pertemuan keluarga** (Jan 2027, usulan 16 Jan) | Dua pihak | ✅ disepakati — **10–15 orang, resto di Serang, tanpa dekorasi** (revisi 12 Des 2026) | Berdua + keluarga inti |
 | **Akad adat Sunda** | Pihak Vely | ✅ disepakati | Penghulu/sesepuh — **belum ditentukan** |
 | Resepsi gaya internasional | Berdua | ✅ disepakati | WO |
 | **Orang tua tidak di pelaminan** — duduk di meja dekat pengantin | Dua pihak | ✅ disepakati | WO / seating |
