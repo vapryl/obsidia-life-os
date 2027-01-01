@@ -60,7 +60,11 @@ Isi ini dulu — semua file lain bergantung ke sini.
 | [[Timeline-Master]] | ⭐ **Checklist utama** — semua tugas per fase, ada deadline |
 | [[Budget]] | Plafon, alokasi per pos, jadwal bayar (1 halaman) |
 | [[Budget-Awal-Sebelum-Pilih-Vendor]] | **Baseline acuan** — disusun sebelum memilih vendor (17 Des 2026) |
-| [[Skenario-F-Zhalova-350-Tamu-2026-12-28]] | **Skenario final (v2026-12-28)**: Zhalova LYDIA + 350 tamu / 840 pax, pos dipangkas, mahar 19,5 jt — total Rp 154,12 jt |
+| [[Skenario-F-Zhalova-350-Tamu-2027-01-01-rev2]] | ⭐ **Skenario aktif (v2027-01-01 rev.2)**: Zhalova LYDIA + 350 tamu / 840 pax, mahar 19,5 jt sudah termasuk cincin nikah & engagement, seserahan & undangan digital masuk kembali — total **Rp 150,42 jt** (kurang Rp 12,42 jt) |
+| [[Skenario-F-Zhalova-350-Tamu-2027-01-01]] | Rev.1 (arsip, v2027-01-01) — total Rp 145,12 jt (kurang Rp 7,12 jt) |
+| [[Skenario-F-Zhalova-350-Tamu-2026-12-28]] | Versi sebelumnya (arsip, v2026-12-28) — total Rp 154,12 jt |
+| [[Pertanyaan-Konfirmasi-Zhalova-2027-01-01]] | 📋 **Semua pertanyaan ke Zhalova** — per section (harga, venue, katering, dekor, MUA, entertainment, dokumentasi, MC/WO, bonus, kontrak) |
+| [[Nego-Zhalova-LYDIA-2027-01-01]] | 🤝 **Strategi nego Zhalova**: buka Rp 103,5 jt → target Rp 110,4 jt → maks Rp 116,4 jt (kontrak 117,52 jt) · peluang per level diskon · script WA |
 | [[Skenario-Zhalova-LYDIA]] | Skenario A–F, coverage paket LYDIA vs baseline, target nego |
 | [[Katering]] | Hitungan porsi: 300 kepala, no-show, biaya per pax |
 | [[Honeymoon]] | Dipisah dari budget, statusnya nanti |

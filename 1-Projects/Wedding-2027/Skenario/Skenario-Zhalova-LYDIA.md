@@ -212,7 +212,9 @@ Kalau **souvenir dihitung per keluarga** (200 pcs × Rp 10 rb = Rp 2 jt, −Rp 1
 
 ---
 
-## 🅵 Skenario F — 350 tamu / 840 pax, pos dipangkas, souvenir dikoreksi *(terbaru, 27 Des 2026)*
+## 🅵 Skenario F — 350 tamu / 840 pax, pos dipangkas, souvenir dikoreksi *(v2026-12-28)*
+
+> [!note] Versi lebih baru: [[Skenario-F-Zhalova-350-Tamu-2027-01-01-rev2|Skenario F rev.2]] (1 Jan 2027) — seserahan Rp 5 jt & undangan digital Rp 0,3 jt masuk kembali → total **Rp 150,42 jt**, kurang **Rp 12,42 jt**. Versi rev.1: [[Skenario-F-Zhalova-350-Tamu-2027-01-01]] (Rp 145,12 jt). Angka di bawah ini masih versi 28 Des.
 
 > [!note] Skenario A–C di atas masih memakai basis souvenir lama (450 pax × Rp 10 rb = Rp 4,5 jt). Basis itu dikoreksi 27 Des 2026 → **300 pax × Rp 10 rb = Rp 3 jt** untuk skenario 300 tamu, **350 pax = Rp 3,5 jt** untuk skenario 350 tamu ([[Log-Keputusan]] #16), karena 450 pax mustahil untuk target 300 kepala. Skenario **D dan E sudah dikoreksi**; F memakai basis koreksi.
 
